@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-10",
+    "delivered": 118,
+    "goal": 120,
+    "on_time": 109,
+    "failed": 4,
+    "distance_km": 412.5
+  },
+  {
+    "date": "2026-12-11",
+    "delivered": 126,
+    "goal": 120,
+    "on_time": 119,
+    "failed": 2,
+    "distance_km": 438.0
+  },
+  {
+    "date": "2026-12-12",
+    "delivered": 131,
+    "goal": 125,
+    "on_time": 124,
+    "failed": 1,
+    "distance_km": 455.2
+  },
+  {
+    "date": "2026-12-13",
+    "delivered": 97,
+    "goal": 125,
+    "on_time": 84,
+    "failed": 9,
+    "distance_km": 390.8
+  },
+  {
+    "date": "2026-12-14",
+    "delivered": 129,
+    "goal": 125,
+    "on_time": 121,
+    "failed": 3,
+    "distance_km": 447.6
+  },
+  {
+    "date": "2026-12-15",
+    "delivered": 134,
+    "goal": 130,
+    "on_time": 128,
+    "failed": 2,
+    "distance_km": 461.3
+  },
+  {
+    "date": "2026-12-16",
+    "delivered": 128,
+    "goal": 130,
+    "on_time": 120,
+    "failed": 4,
+    "distance_km": 449.9
+  }
+]
